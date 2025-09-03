@@ -1,0 +1,5 @@
+{
+  "name": "2D Apparel Converter",
+  "description": "An application that uses AI to convert photos of clothing into 2D flat illustrations, perfect for mockups and design previews.",
+  "requestFramePermissions": []
+}
